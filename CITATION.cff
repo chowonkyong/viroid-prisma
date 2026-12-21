@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use this code or the curated dataset, please cite the manuscript and the archived release."
+title: "PRISMA Guided Curation and Metadata Recovery of Global Viroid Sequence Records"
+type: software
+authors:
+  - family-names: "Kim"
+    given-names: "Jisu"
+  - family-names: "Shin"
+    given-names: "Chaemin"
+  - family-names: "Min"
+    given-names: "Dongjoo"
+  - family-names: "Choi"
+    given-names: "Hoseong"
+  - family-names: "Lee"
+    given-names: "Bong Choon"
+  - family-names: "Hong"
+    given-names: "Jin-Sung"
+  - family-names: "Cho"
+    given-names: "Won Kyong"
+version: "1.0.0"
+date-released: "2026-12-21"
+license: MIT
+keywords:
+  - viroid
+  - PRISMA
+  - NCBI nuccore
+  - metadata recovery
+  - sequence records
+abstract: "Code, supplementary data, and figures for PRISMA-guided curation and metadata recovery of global viroid sequence records retrieved from NCBI nuccore on 14 December 2026 (17,285 retrieved; 17,154 included). Code is MIT licensed; data and figures are CC BY 4.0."

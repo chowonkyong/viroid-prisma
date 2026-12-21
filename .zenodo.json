@@ -1,0 +1,39 @@
+{
+  "title": "PRISMA Guided Curation and Metadata Recovery of Global Viroid Sequence Records",
+  "upload_type": "software",
+  "access_right": "open",
+  "license": "mit",
+  "creators": [
+    {
+      "name": "Kim, Jisu"
+    },
+    {
+      "name": "Shin, Chaemin"
+    },
+    {
+      "name": "Min, Dongjoo"
+    },
+    {
+      "name": "Choi, Hoseong"
+    },
+    {
+      "name": "Lee, Bong Choon"
+    },
+    {
+      "name": "Hong, Jin-Sung"
+    },
+    {
+      "name": "Cho, Won Kyong"
+    }
+  ],
+  "description": "Code, supplementary data, and figures for the manuscript 'PRISMA Guided Curation and Metadata Recovery of Global Viroid Sequence Records'. Public viroid sequence records in NCBI nuccore (query Viroids[Organism], retrieved 14 December 2026) were curated following the PRISMA 2020 framework adapted for sequence records: 17,285 records retrieved and 17,154 included (14,828 natural hosts and 2,326 Nicotiana benthamiana). Missing host, sample country, and collection year values were recovered from record text and linked records, with a source tag for every recovered value. Dual licensing: source code is MIT licensed (see LICENSE); supplementary data and figures are licensed under Creative Commons Attribution 4.0 International (CC BY 4.0, see LICENSE-DATA.md). The Zenodo license field records the code license (MIT).",
+  "keywords": [
+    "viroid",
+    "PRISMA",
+    "NCBI nuccore",
+    "metadata recovery",
+    "sequence records",
+    "Nicotiana benthamiana"
+  ],
+  "version": "1.0.0"
+}
