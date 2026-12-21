@@ -119,7 +119,9 @@ python3 scripts/audit_numbers.py \
 If you use this code or the curated dataset, please cite the manuscript
 above and the archived release:
 
-Zenodo DOI will be added after first release.
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25468777.svg)](https://doi.org/10.5281/zenodo.25468777)
+
+Archived release v1.0.0: https://doi.org/10.5281/zenodo.25468779
 
 ## License
 

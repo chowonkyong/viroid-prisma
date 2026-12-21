@@ -18,6 +18,7 @@ authors:
   - family-names: "Cho"
     given-names: "Won Kyong"
 version: "1.0.0"
+doi: "10.5281/zenodo.25468777"
 date-released: "2026-12-21"
 license: MIT
 keywords:
