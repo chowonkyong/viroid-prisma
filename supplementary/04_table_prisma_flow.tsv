@@ -1,0 +1,10 @@
+stage	metric	count	notes
+Identification	n_identified_raw	17285	NCBI nucleotide search & GenBank parse
+Deduplication_PreScreen	removed_duplicate_accession	0	Duplicate accession removed
+Deduplication_PreScreen	removed_missing_accession_or_org	0	Missing accession or organism
+Deduplication_PreScreen	removed_non_viroid	103	Non-viroid / vector / satellite / phage patterns
+Screening	removed_length_out_of_range	28	Outside 100-2000 nt
+Screening_Summary	total_excluded	131	Exact sum of excluded records
+Included_Master	n_included_master_cohort	17154	Final Master Cohort
+Cohort_Split	natural_host_subset_excl_nb	14828	is_model_host_nb == False
+Cohort_Split	nb_model_host_subset	2326	is_model_host_nb == True (Nicotiana benthamiana)

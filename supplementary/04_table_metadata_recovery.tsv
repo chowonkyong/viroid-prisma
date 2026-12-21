@@ -1,0 +1,4 @@
+metadata_field	total_master_records	raw_known	after_step1_regex_dict	after_step2_linked_records	net_gain_vs_raw	remaining_unknown	effective_known_pct
+host	17154	10898	17132	17132	6234	22	99.87
+country	17154	5826	5910	6067	241	11087	35.37
+year	17154	4108	4147	4215	107	12939	24.57

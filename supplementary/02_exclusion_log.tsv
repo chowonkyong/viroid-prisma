@@ -1,0 +1,132 @@
+row_num	accession	organism	stage	reason
+44	QB201091	Exserohilum turcicum viroid-like RNA 1	Pre_Screening	non_viroid_pattern:\bviroid-like\b
+128	QP003124	Australian grapevine viroid	Screening	length_out_of_range(30_nt;allowed_100_2000)
+130	QP003122	Grapevine yellow speckle viroid 2	Screening	length_out_of_range(37_nt;allowed_100_2000)
+132	QP003120	Citrus exocortis viroid	Screening	length_out_of_range(48_nt;allowed_100_2000)
+133	QP003119	Citrus exocortis viroid	Screening	length_out_of_range(43_nt;allowed_100_2000)
+135	QP003117	Grapevine yellow speckle viroid 1	Screening	length_out_of_range(52_nt;allowed_100_2000)
+136	QP003116	Grapevine yellow speckle viroid 1	Screening	length_out_of_range(48_nt;allowed_100_2000)
+138	QP003114	Hop stunt viroid	Screening	length_out_of_range(51_nt;allowed_100_2000)
+139	QP003113	Hop stunt viroid	Screening	length_out_of_range(46_nt;allowed_100_2000)
+141	QP003111	Hop latent viroid	Screening	length_out_of_range(39_nt;allowed_100_2000)
+142	QP003110	Hop latent viroid	Screening	length_out_of_range(35_nt;allowed_100_2000)
+144	QP003108	Chrysanthemum stunt viroid	Screening	length_out_of_range(47_nt;allowed_100_2000)
+145	QP003107	Chrysanthemum stunt viroid	Screening	length_out_of_range(46_nt;allowed_100_2000)
+147	QP003105	Potato spindle tuber viroid	Screening	length_out_of_range(44_nt;allowed_100_2000)
+148	QP003104	Potato spindle tuber viroid	Screening	length_out_of_range(40_nt;allowed_100_2000)
+150	QP003102	Potato spindle tuber viroid	Screening	length_out_of_range(44_nt;allowed_100_2000)
+151	QP003101	Potato spindle tuber viroid	Screening	length_out_of_range(46_nt;allowed_100_2000)
+175	PV006694	Citrus bark cracking viroid	Screening	length_out_of_range(98_nt;allowed_100_2000)
+182	PV006687	Citrus bark cracking viroid	Screening	length_out_of_range(98_nt;allowed_100_2000)
+298	PV739843	Pospiviroid machoplantae	Screening	length_out_of_range(91_nt;allowed_100_2000)
+300	PV739841	Pospiviroid machoplantae	Screening	length_out_of_range(95_nt;allowed_100_2000)
+666	PQ586450	Grapevine hammerhead viroid-like RNA	Pre_Screening	non_viroid_pattern:\bviroid-like\b
+1624	OP454267	Grapevine hammerhead viroid-like RNA	Pre_Screening	non_viroid_pattern:\bviroid-like\b
+1625	OP454266	Grapevine hammerhead viroid-like RNA	Pre_Screening	non_viroid_pattern:\bviroid-like\b
+1626	OP454265	Grapevine hammerhead viroid-like RNA	Pre_Screening	non_viroid_pattern:\bviroid-like\b
+2171	ON862499	Botryosphaeria dothidea circular viroid-like	Pre_Screening	non_viroid_pattern:\bviroid-like\b
+2416	OP418149	citrus transiently-associated hammerhead	Pre_Screening	non_viroid_pattern:\bviroid-like\b
+2417	OP418148	citrus transiently-associated hammerhead	Pre_Screening	non_viroid_pattern:\bviroid-like\b
+2418	OP418147	citrus transiently-associated hammerhead	Pre_Screening	non_viroid_pattern:\bviroid-like\b
+2419	OP418146	citrus transiently-associated hammerhead	Pre_Screening	non_viroid_pattern:\bviroid-like\b
+2420	OP418145	citrus transiently-associated hammerhead	Pre_Screening	non_viroid_pattern:\bviroid-like\b
+2421	OP418144	citrus transiently-associated hammerhead	Pre_Screening	non_viroid_pattern:\bviroid-like\b
+2422	OP418143	citrus transiently-associated hammerhead	Pre_Screening	non_viroid_pattern:\bviroid-like\b
+2423	OP418142	citrus transiently-associated hammerhead	Pre_Screening	non_viroid_pattern:\bviroid-like\b
+2424	OP418141	citrus transiently-associated hammerhead	Pre_Screening	non_viroid_pattern:\bviroid-like\b
+2425	OP418140	citrus transiently-associated hammerhead	Pre_Screening	non_viroid_pattern:\bviroid-like\b
+2426	OP418139	citrus transiently-associated hammerhead	Pre_Screening	non_viroid_pattern:\bviroid-like\b
+2427	OP418138	citrus transiently-associated hammerhead	Pre_Screening	non_viroid_pattern:\bviroid-like\b
+2428	OP418137	citrus transiently-associated hammerhead	Pre_Screening	non_viroid_pattern:\bviroid-like\b
+2429	OP418136	citrus transiently-associated hammerhead	Pre_Screening	non_viroid_pattern:\bviroid-like\b
+2430	OP418135	citrus transiently-associated hammerhead	Pre_Screening	non_viroid_pattern:\bviroid-like\b
+2431	OP418134	citrus transiently-associated hammerhead	Pre_Screening	non_viroid_pattern:\bviroid-like\b
+2432	OP418133	citrus transiently-associated hammerhead	Pre_Screening	non_viroid_pattern:\bviroid-like\b
+2433	OP418132	citrus transiently-associated hammerhead	Pre_Screening	non_viroid_pattern:\bviroid-like\b
+2434	OP418131	citrus transiently-associated hammerhead	Pre_Screening	non_viroid_pattern:\bviroid-like\b
+2435	OP418130	citrus transiently-associated hammerhead	Pre_Screening	non_viroid_pattern:\bviroid-like\b
+2436	OP418129	citrus transiently-associated hammerhead	Pre_Screening	non_viroid_pattern:\bviroid-like\b
+2437	OP418128	citrus transiently-associated hammerhead	Pre_Screening	non_viroid_pattern:\bviroid-like\b
+2438	OP418127	citrus transiently-associated hammerhead	Pre_Screening	non_viroid_pattern:\bviroid-like\b
+2439	OP418126	citrus transiently-associated hammerhead	Pre_Screening	non_viroid_pattern:\bviroid-like\b
+2440	OP418125	citrus transiently-associated hammerhead	Pre_Screening	non_viroid_pattern:\bviroid-like\b
+2441	OP418124	citrus transiently-associated hammerhead	Pre_Screening	non_viroid_pattern:\bviroid-like\b
+2442	OP418123	citrus transiently-associated hammerhead	Pre_Screening	non_viroid_pattern:\bviroid-like\b
+2443	OP418122	citrus transiently-associated hammerhead	Pre_Screening	non_viroid_pattern:\bviroid-like\b
+2444	OP418121	citrus transiently-associated hammerhead	Pre_Screening	non_viroid_pattern:\bviroid-like\b
+2445	OP418120	citrus transiently-associated hammerhead	Pre_Screening	non_viroid_pattern:\bviroid-like\b
+5421	MT577542	fig hammerhead viroid-like RNA	Pre_Screening	non_viroid_pattern:\bviroid-like\b
+5422	MT577541	fig hammerhead viroid-like RNA	Pre_Screening	non_viroid_pattern:\bviroid-like\b
+5423	MT577540	fig hammerhead viroid-like RNA	Pre_Screening	non_viroid_pattern:\bviroid-like\b
+5424	MT577539	fig hammerhead viroid-like RNA	Pre_Screening	non_viroid_pattern:\bviroid-like\b
+5425	MT577538	fig hammerhead viroid-like RNA	Pre_Screening	non_viroid_pattern:\bviroid-like\b
+5426	MT577537	fig hammerhead viroid-like RNA	Pre_Screening	non_viroid_pattern:\bviroid-like\b
+5427	MT577536	fig hammerhead viroid-like RNA	Pre_Screening	non_viroid_pattern:\bviroid-like\b
+5428	MT577535	fig hammerhead viroid-like RNA	Pre_Screening	non_viroid_pattern:\bviroid-like\b
+5429	MT577534	fig hammerhead viroid-like RNA	Pre_Screening	non_viroid_pattern:\bviroid-like\b
+5459	MN704845	Coconut cadang-cadang viroid	Screening	length_out_of_range(69_nt;allowed_100_2000)
+5523	S52178	Potato spindle tuber viroid	Screening	length_out_of_range(65_nt;allowed_100_2000)
+5631	MK791516	Grapevine hammerhead viroid-like RNA	Pre_Screening	non_viroid_pattern:\bviroid-like\b
+5632	MK791515	Grapevine hammerhead viroid-like RNA	Pre_Screening	non_viroid_pattern:\bviroid-like\b
+6205	NC_035620	Lychee viroid-like RNA	Pre_Screening	non_viroid_pattern:\bviroid-like\b
+6206	NC_028271	Cherry small circular viroid-like RNA 1	Pre_Screening	non_viroid_pattern:\bviroid-like\b
+6207	NC_028132	Apple hammerhead viroid-like circular RNA	Pre_Screening	non_viroid_pattern:\bviroid-like\b
+6210	NC_022893	Cherry leaf scorch small circular viroid-like	Pre_Screening	non_viroid_pattern:\bviroid-like\b
+6217	NC_011362	Mulberry small circular viroid-like RNA 1	Pre_Screening	non_viroid_pattern:\bviroid-like\b
+6325	MF616008	Coconut cadang-cadang viroid	Screening	length_out_of_range(66_nt;allowed_100_2000)
+6330	MF616003	Coconut cadang-cadang viroid	Screening	length_out_of_range(93_nt;allowed_100_2000)
+6332	MF616001	Coconut cadang-cadang viroid	Screening	length_out_of_range(97_nt;allowed_100_2000)
+6387	MF093720	Grapevine hammerhead viroid-like RNA	Pre_Screening	non_viroid_pattern:\bviroid-like\b
+6388	MF093719	Grapevine hammerhead viroid-like RNA	Pre_Screening	non_viroid_pattern:\bviroid-like\b
+6431	MG662376	Apple hammerhead viroid-like RNA	Pre_Screening	non_viroid_pattern:\bviroid-like\b
+6432	MG662375	Apple hammerhead viroid-like RNA	Pre_Screening	non_viroid_pattern:\bviroid-like\b
+6433	MG662374	Apple hammerhead viroid-like RNA	Pre_Screening	non_viroid_pattern:\bviroid-like\b
+6434	MG662373	Apple hammerhead viroid-like RNA	Pre_Screening	non_viroid_pattern:\bviroid-like\b
+6435	MG662372	Apple hammerhead viroid-like RNA	Pre_Screening	non_viroid_pattern:\bviroid-like\b
+6588	MF402938	Apple hammerhead viroid-like circular RNA	Pre_Screening	non_viroid_pattern:\bviroid-like\b
+6589	MF402937	Apple hammerhead viroid-like circular RNA	Pre_Screening	non_viroid_pattern:\bviroid-like\b
+6590	MF402936	Apple hammerhead viroid-like circular RNA	Pre_Screening	non_viroid_pattern:\bviroid-like\b
+6591	MF402935	Apple hammerhead viroid-like circular RNA	Pre_Screening	non_viroid_pattern:\bviroid-like\b
+6592	MF402934	Apple hammerhead viroid-like circular RNA	Pre_Screening	non_viroid_pattern:\bviroid-like\b
+6593	MF402933	Apple hammerhead viroid-like circular RNA	Pre_Screening	non_viroid_pattern:\bviroid-like\b
+6594	MF402932	Apple hammerhead viroid-like circular RNA	Pre_Screening	non_viroid_pattern:\bviroid-like\b
+6595	MF402931	Apple hammerhead viroid-like circular RNA	Pre_Screening	non_viroid_pattern:\bviroid-like\b
+6596	MF402930	Apple hammerhead viroid-like circular RNA	Pre_Screening	non_viroid_pattern:\bviroid-like\b
+6597	MF402929	Apple hammerhead viroid-like circular RNA	Pre_Screening	non_viroid_pattern:\bviroid-like\b
+7434	KR736334	Grapevine hammerhead viroid-like RNA	Pre_Screening	non_viroid_pattern:\bviroid-like\b
+7438	KR605506	Apple hammerhead viroid-like circular RNA	Pre_Screening	non_viroid_pattern:\bviroid-like\b
+7785	KJ532933	Mulberry small circular viroid-like RNA 3	Pre_Screening	non_viroid_pattern:\bviroid-like\b
+7786	KJ532932	Mulberry small circular viroid-like RNA 2	Pre_Screening	non_viroid_pattern:\bviroid-like\b
+7787	KJ532931	Mulberry small circular viroid-like RNA 1	Pre_Screening	non_viroid_pattern:\bviroid-like\b
+7830	KC993898	Cherry small circular viroid-like RNA 1	Pre_Screening	non_viroid_pattern:\bviroid-like\b
+7831	KC993897	Cherry small circular viroid-like RNA 1	Pre_Screening	non_viroid_pattern:\bviroid-like\b
+7832	KC993896	Cherry small circular viroid-like RNA 1	Pre_Screening	non_viroid_pattern:\bviroid-like\b
+7833	KC993895	Cherry small circular viroid-like RNA 1	Pre_Screening	non_viroid_pattern:\bviroid-like\b
+7834	KC993894	Cherry small circular viroid-like RNA 1	Pre_Screening	non_viroid_pattern:\bviroid-like\b
+7835	KC993893	Cherry small circular viroid-like RNA 1	Pre_Screening	non_viroid_pattern:\bviroid-like\b
+7836	KC993892	Cherry small circular viroid-like RNA 1	Pre_Screening	non_viroid_pattern:\bviroid-like\b
+7837	KC993891	Cherry small circular viroid-like RNA 1	Pre_Screening	non_viroid_pattern:\bviroid-like\b
+7838	KF516926	Cherry leaf scorch small circular viroid-like	Pre_Screening	non_viroid_pattern:\bviroid-like\b
+7839	KF516925	Cherry leaf scorch small circular viroid-like	Pre_Screening	non_viroid_pattern:\bviroid-like\b
+7840	KF516924	Cherry leaf scorch small circular viroid-like	Pre_Screening	non_viroid_pattern:\bviroid-like\b
+7841	KF516923	Cherry leaf scorch small circular viroid-like	Pre_Screening	non_viroid_pattern:\bviroid-like\b
+14313	JQ809700	Mulberry small circular viroid-like RNA 1	Pre_Screening	non_viroid_pattern:\bviroid-like\b
+14733	DQ357628	Cherry small circular viroid-like RNA 1	Pre_Screening	non_viroid_pattern:\bviroid-like\b
+14734	DQ357627	Cherry small circular viroid-like RNA 1	Pre_Screening	non_viroid_pattern:\bviroid-like\b
+14735	DQ357626	Cherry small circular viroid-like RNA 1	Pre_Screening	non_viroid_pattern:\bviroid-like\b
+14736	DQ357625	Cherry small circular viroid-like RNA 1	Pre_Screening	non_viroid_pattern:\bviroid-like\b
+14737	DQ357624	Cherry small circular viroid-like RNA 1	Pre_Screening	non_viroid_pattern:\bviroid-like\b
+14738	DQ357623	Cherry small circular viroid-like RNA 2	Pre_Screening	non_viroid_pattern:\bviroid-like\b
+14739	DQ357622	Cherry small circular viroid-like RNA 2	Pre_Screening	non_viroid_pattern:\bviroid-like\b
+14740	DQ357621	Cherry small circular viroid-like RNA 2	Pre_Screening	non_viroid_pattern:\bviroid-like\b
+14741	DQ357620	Cherry small circular viroid-like RNA 1	Pre_Screening	non_viroid_pattern:\bviroid-like\b
+14742	DQ357619	Cherry small circular viroid-like RNA 1	Pre_Screening	non_viroid_pattern:\bviroid-like\b
+14743	DQ357618	Cherry small circular viroid-like RNA 1	Pre_Screening	non_viroid_pattern:\bviroid-like\b
+14744	DQ357617	Cherry small circular viroid-like RNA 1	Pre_Screening	non_viroid_pattern:\bviroid-like\b
+14745	DQ357616	Cherry small circular viroid-like RNA 1	Pre_Screening	non_viroid_pattern:\bviroid-like\b
+14746	DQ357615	Cherry small circular viroid-like RNA 1	Pre_Screening	non_viroid_pattern:\bviroid-like\b
+16437	Y12833	Cherry small circular viroid-like RNA	Pre_Screening	non_viroid_pattern:\bviroid-like\b
+16439	EU547491	Mulberry small circular viroid-like RNA 1	Pre_Screening	non_viroid_pattern:\bviroid-like\b
+17133	Y18034	Pear blister canker viroid	Screening	length_out_of_range(63_nt;allowed_100_2000)
+17135	Y18032	Pear blister canker viroid	Screening	length_out_of_range(91_nt;allowed_100_2000)
+17137	Y18030	Pear blister canker viroid	Screening	length_out_of_range(72_nt;allowed_100_2000)

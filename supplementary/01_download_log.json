@@ -1,0 +1,19 @@
+{
+  "step": "01_download_viroids",
+  "mode": "ncbi_download",
+  "started_at_utc": "2026-12-14T10:01:32.493756+00:00",
+  "finished_at_utc": "2026-12-14T10:16:12.183704+00:00",
+  "query": "Viroids[Organism]",
+  "retmax": 100000,
+  "retrieval_date_config": "",
+  "uid_count_esearch": 17285,
+  "parsed_gb_records": 17285,
+  "records_with_gb_date": 17285,
+  "records_with_pubmed_id": 8641,
+  "records_with_bioproject": 294,
+  "outputs": {
+    "gb": "/mnt/c/viroid_prisma/01_viroids_raw.gb",
+    "fasta": "/mnt/c/viroid_prisma/01_viroids_raw.fasta",
+    "tsv": "/mnt/c/viroid_prisma/01_raw_records.tsv"
+  }
+}

@@ -1,0 +1,76 @@
+dimension	rank	value	count	pct_of_master
+effective_host	1	Prunus persica	7279	42.43
+effective_host	2	Nicotiana benthamiana	2326	13.56
+effective_host	3	Vitis vinifera	1544	9.0
+effective_host	4	Citrus spp.	1227	7.15
+effective_host	5	Chrysanthemum morifolium	1059	6.17
+effective_host	6	Humulus lupulus	565	3.29
+effective_host	7	Malus domestica	539	3.14
+effective_host	8	Solanum tuberosum	426	2.48
+effective_host	9	Solanum lycopersicum	361	2.1
+effective_host	10	Persea americana	207	1.21
+effective_host	11	Morus alba	142	0.83
+effective_host	12	Prunus spp.	140	0.82
+effective_host	13	Cannabis sativa	139	0.81
+effective_host	14	Solanum melongena	120	0.7
+effective_host	15	Pyrus spp.	100	0.58
+effective_host	16	Capsicum annuum	80	0.47
+effective_host	17	Solanum jasminoides	76	0.44
+effective_host	18	Dahlia pinnata	62	0.36
+effective_host	19	Coleus blumei	60	0.35
+effective_host	20	Prunus avium	58	0.34
+effective_host	21	Prunus domestica	39	0.23
+effective_host	22	Pistacia vera	38	0.22
+effective_host	23	Diospyros kaki	29	0.17
+effective_host	24	Cocos nucifera	27	0.16
+effective_host	25	Columnea latent	25	0.15
+effective_country	1	Unknown	11087	64.63
+effective_country	2	China	1096	6.39
+effective_country	3	South Korea	715	4.17
+effective_country	4	Russia	417	2.43
+effective_country	5	United States	410	2.39
+effective_country	6	South Africa	379	2.21
+effective_country	7	Turkey	317	1.85
+effective_country	8	Italy	277	1.61
+effective_country	9	Iran	266	1.55
+effective_country	10	India	210	1.22
+effective_country	11	Japan	201	1.17
+effective_country	12	Thailand	187	1.09
+effective_country	13	Australia	164	0.96
+effective_country	14	Greece	155	0.9
+effective_country	15	Tunisia	152	0.89
+effective_country	16	Spain	119	0.69
+effective_country	17	Mexico	107	0.62
+effective_country	18	Germany	103	0.6
+effective_country	19	Brazil	93	0.54
+effective_country	20	Pakistan	88	0.51
+effective_country	21	Hungary	52	0.3
+effective_country	22	Canada	52	0.3
+effective_country	23	Malaysia	46	0.27
+effective_country	24	Egypt	43	0.25
+effective_country	25	Chile	37	0.22
+effective_year	1	Unknown	12939	75.43
+effective_year	2	2018	384	2.24
+effective_year	3	2019	377	2.2
+effective_year	4	2014	353	2.06
+effective_year	5	2022	347	2.02
+effective_year	6	2015	342	1.99
+effective_year	7	2017	243	1.42
+effective_year	8	2016	229	1.33
+effective_year	9	2009	221	1.29
+effective_year	10	2021	178	1.04
+effective_year	11	2023	172	1.0
+effective_year	12	2012	172	1.0
+effective_year	13	2005	155	0.9
+effective_year	14	2010	154	0.9
+effective_year	15	2020	145	0.85
+effective_year	16	2013	142	0.83
+effective_year	17	2024	130	0.76
+effective_year	18	2008	122	0.71
+effective_year	19	2025	93	0.54
+effective_year	20	2011	90	0.52
+effective_year	21	2007	42	0.24
+effective_year	22	2006	36	0.21
+effective_year	23	1986	15	0.09
+effective_year	24	2000	15	0.09
+effective_year	25	2026	13	0.08

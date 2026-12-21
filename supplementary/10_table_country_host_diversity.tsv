@@ -1,0 +1,204 @@
+dimension	entity	total_records	unique_viroid_taxa	dominant_taxon	dominant_share_pct
+country	China	1096	45	Hostuviroid impedihumuli	26.19
+country	South Korea	715	20	Pospiviroid impedichrysanthemi	39.44
+country	Russia	417	8	Hostuviroid impedihumuli	36.93
+country	United States	410	28	Cocadviroid latenshumuli	33.9
+country	South Africa	379	15	Avsunviroid albamaculaperseae	26.12
+country	Turkey	317	17	Pelamoviroid latenspruni	27.76
+country	Italy	277	20	Pelamoviroid latenspruni	41.88
+country	Iran	266	17	Hostuviroid impedihumuli	34.21
+country	India	210	18	Apscaviroid cicatricimali	20.48
+country	Japan	201	15	Apple fruit crinkle viroid	49.75
+country	Thailand	187	9	Pospiviroid parvicapsici	41.18
+country	Australia	164	16	Apscaviroid etacitri	41.46
+country	Greece	155	11	Hostuviroid impedihumuli	27.1
+country	Tunisia	152	9	Pelamoviroid latenspruni	78.29
+country	Spain	119	11	Apscaviroid nanocitri	28.57
+country	Mexico	107	9	Pospiviroid machoplantae	28.04
+country	Germany	103	10	Pelamoviroid malleusmali	50.49
+country	Brazil	93	8	Pospiviroid impedichrysanthemi	38.71
+country	Pakistan	88	11	Apscaviroid epsiloncitri	23.86
+country	Hungary	52	6	Pelamoviroid malleusmali	46.15
+country	Canada	52	11	Pelamoviroid malleusmali	44.23
+country	Malaysia	46	8	Cocadviroid cadangi	41.3
+country	Egypt	43	8	Apscaviroid nanocitri	25.58
+country	Chile	37	6	Apscaviroid alphaflavivitis	24.32
+country	Poland	37	3	Pospiviroid fusituberis	67.57
+country	Nigeria	33	4	Hostuviroid impedihumuli	36.36
+country	Morocco	33	5	Hostuviroid impedihumuli	54.55
+country	Israel	32	7	Apscaviroid nanocitri	62.5
+country	Belgium	31	6	Pospiviroid latenscolumneae	61.29
+country	Netherlands	29	7	Pospiviroid fusituberis	58.62
+country	Argentina	26	8	Hostuviroid impedihumuli	34.62
+country	Colombia	24	4	Hostuviroid impedihumuli	37.5
+country	Czech Republic	23	4	Hostuviroid impedihumuli	34.78
+country	Denmark	17	3	Pospiviroid latenscolumneae	64.71
+country	New Zealand	14	7	Pospiviroid fusituberis	42.86
+country	Peru	14	3	Pospiviroid fusituberis	35.71
+country	United Kingdom	13	6	Pospiviroid fusituberis	38.46
+country	Cuba	10	1	Hostuviroid impedihumuli	100.0
+country	Iraq	9	5	Pospiviroid exocortiscitri	55.56
+country	Nepal	9	3	Apscaviroid nanocitri	33.33
+country	Kenya	7	2	Pospiviroid fusituberis	85.71
+country	France	6	5	Pospiviroid latenscolumneae	33.33
+country	Taiwan	6	3	Hostuviroid impedihumuli	50.0
+country	Portugal	3	2	Pospiviroid chloronani	66.67
+country	Austria	3	2	Apple chlorotic fruit spot viroid	66.67
+country	Sri Lanka	1	1	Hostuviroid impedihumuli	100.0
+country	Norway	1	1	Pospiviroid chloronani	100.0
+host	Prunus persica	7279	4	Pelamoviroid latenspruni	99.19
+host	Nicotiana benthamiana	2326	2	Pospiviroid fusituberis	99.96
+host	Vitis vinifera	1544	12	Apscaviroid alphaflavivitis	35.49
+host	Citrus spp.	1227	17	Pospiviroid exocortiscitri	25.26
+host	Chrysanthemum morifolium	1059	4	Pelamoviroid maculachrysanthemi	55.05
+host	Humulus lupulus	565	6	Hostuviroid impedihumuli	60.0
+host	Malus domestica	539	14	Pelamoviroid malleusmali	40.26
+host	Solanum tuberosum	426	3	Pospiviroid fusituberis	96.48
+host	Solanum lycopersicum	361	15	Pospiviroid latenscolumneae	22.16
+host	Persea americana	207	4	Avsunviroid albamaculaperseae	91.79
+host	Morus alba	142	1	Hostuviroid impedihumuli	100.0
+host	Prunus spp.	140	4	Apscaviroid latenspruni	62.14
+host	Cannabis sativa	139	1	Cocadviroid latenshumuli	100.0
+host	Solanum melongena	120	3	Elaviroid latensmelongenae	86.67
+host	Pyrus spp.	100	5	Pear blister canker viroid	70.0
+host	Capsicum annuum	80	4	Pospiviroid parvicapsici	71.25
+host	Solanum jasminoides	76	7	Pospiviroid fusituberis	57.89
+host	Dahlia pinnata	62	4	Pospiviroid fusituberis	69.35
+host	Coleus blumei	60	13	Coleus blumei viroid 1	40.0
+host	Prunus avium	58	5	Hostuviroid impedihumuli	50.0
+host	Prunus domestica	39	2	Hostuviroid impedihumuli	84.62
+host	Pistacia vera	38	2	Cocadviroid rimocitri	63.16
+host	Diospyros kaki	29	4	Apple fruit crinkle viroid	62.07
+host	Cocos nucifera	27	2	Cocadviroid cadangi	92.59
+host	Columnea latent	25	1	Pospiviroid latenscolumneae	100.0
+host	Mexican papita	23	2	Mexican papita viroid	95.65
+host	Ficus carica	22	3	Hostuviroid impedihumuli	59.09
+host	Tahiti lime	20	2	Apscaviroid nanocitri	65.0
+host	Apscaviroid cicatricimali	16	1	Apscaviroid cicatricimali	100.0
+host	Apricot cv	16	1	Hostuviroid impedihumuli	100.0
+host	Hibiscus rosa-sinensis	14	3	Hostuviroid impedihumuli	85.71
+host	Solanum nigrum	13	2	Pospiviroid fusituberis	84.62
+host	Elaeis guineensis	12	1	Cocadviroid cadangi	100.0
+host	Argyranthemum frutescens	11	1	Pospiviroid impedichrysanthemi	100.0
+host	Solanum laxum	10	3	Pospiviroid exocortiscitri	40.0
+host	Prunus mume	8	2	Pelamoviroid latenspruni	50.0
+host	Cucumis sativus	8	4	Apscaviroid cicatricimali	50.0
+host	Gynura aurantiaca	7	3	Pospiviroid exocortiscitri	71.43
+host	Punica granatum	7	2	Apscaviroid fossulamali	71.43
+host	Hevea brasiliensis	7	1	Rubber viroid India/2009	100.0
+host	Solanum sp	7	1	Pospiviroid fusituberis	100.0
+host	Brugmansia sp	7	1	Pospiviroid fusituberis	100.0
+host	Pistacia atlantica	6	1	Cocadviroid rimocitri	100.0
+host	Celosia argentea	6	2	Iresine viroid 1	66.67
+host	Myzus persicae	6	1	Pospiviroid machoplantae	100.0
+host	Dendrobium nobile	6	1	Dendrobium viroid	100.0
+host	Dendrobium officinale	6	1	Dendrobium viroid	100.0
+host	Dendrobium phalaenopsis	6	1	Dendrobium viroid	100.0
+host	Solanum anguivi	6	1	Pospiviroid fusituberis	100.0
+host	Solanum stoloniferum	6	1	Pospiviroid fusituberis	100.0
+host	Etrog medica	6	5	Pospiviroid exocortiscitri	33.33
+host	Atriplex semilunaris	6	1	Pospiviroid fusituberis	100.0
+host	Iresine viroid	5	1	Iresine viroid 1	100.0
+host	Solanum sisymbriifolium	5	1	Pospiviroid fusituberis	100.0
+host	Petunia sp	5	2	Pospiviroid chloronani	60.0
+host	Cestrum nocturnum	5	1	Pospiviroid fusituberis	100.0
+host	Solanum rantonnetii	5	2	Pospiviroid fusituberis	80.0
+host	Cestrum aurantiacum	5	2	Pospiviroid fusituberis	80.0
+host	Dendrathema grandiflora	5	1	Pospiviroid impedichrysanthemi	100.0
+host	Acalypha australis	4	1	Hostuviroid impedihumuli	100.0
+host	Bemisia tabaci	4	1	Pospiviroid machoplantae	100.0
+host	Gerbera jasmoni	4	1	Apscaviroid cicatricimali	100.0
+host	Dendrocalamus sp	4	1	Apscaviroid cicatricimali	100.0
+host	Cestrum elegans	4	1	Pospiviroid fusituberis	100.0
+host	Gloxinia nematanthodes	4	1	Pospiviroid latenscolumneae	100.0
+host	Gloxinia purpurascens	4	1	Pospiviroid latenscolumneae	100.0
+host	Prunus cerasus	3	3	Apscaviroid cicatricimali	33.33
+host	Cucumis melo	3	2	Pospiviroid parvicapsici	66.67
+host	Physalis peruviana	3	1	Pospiviroid fusituberis	100.0
+host	Vaccinium sp	3	1	Pospiviroid exocortiscitri	100.0
+host	Solanum stramoniifolium	3	1	Pospiviroid latenscolumneae	100.0
+host	Lycianthes rantonnetii	3	2	Pospiviroid fusituberis	66.67
+host	Gloxinia gymnostoma	3	1	Pospiviroid latenscolumneae	100.0
+host	Ziziphus jujuba	2	1	Citrus exocortis Yucatan viroid	100.0
+host	Datura metel	2	1	Pospiviroid machoplantae	100.0
+host	Opuntia ficus	2	1	Opuntia viroid 1	100.0
+host	Juglans regia	2	1	Pelamoviroid latenspruni	100.0
+host	Solanum coagulans	2	1	Pospiviroid fusituberis	100.0
+host	Solanum dasyphyllum	2	1	Pospiviroid fusituberis	100.0
+host	Thomson navel	2	1	Pospiviroid exocortiscitri	100.0
+host	Portulaca latent	2	1	Portulaca latent viroid	100.0
+host	Diospyros virginiana	2	1	Persimmon viroid 2	100.0
+host	Rhagodia eremaea	2	1	Pospiviroid fusituberis	100.0
+host	Datura leichhardtii	2	1	Pospiviroid fusituberis	100.0
+host	Ixeridium dentatum	2	2	Apscaviroid alphaflavivitis	50.0
+host	Portulaca sp	2	1	Iresine viroid 1	100.0
+host	Verbena sp	2	1	Pospiviroid exocortiscitri	100.0
+host	Solanum muricatum	2	1	Pospiviroid fusituberis	100.0
+host	Cestrum endlicheri	2	1	Pospiviroid fusituberis	100.0
+host	Streptosolen jamesonii	2	2	Pospiviroid apicimpeditum	50.0
+host	Pericallis hybrida	2	1	Pospiviroid impedichrysanthemi	100.0
+host	Pink grapefruit	2	1	Hostuviroid impedihumuli	100.0
+host	Vinca major	2	2	Pospiviroid impedichrysanthemi	50.0
+host	Nicotiana tabacum	2	1	Pospiviroid fusituberis	100.0
+host	Vigna angularis	1	1	Hostuviroid impedihumuli	100.0
+host	Phorodon cannabis	1	1	Cocadviroid latenshumuli	100.0
+host	Phytolacca americana	1	1	Pospiviroid exocortiscitri	100.0
+host	Homo sapiens	1	1	colorectal cancer-associated viroid	100.0
+host	Cucurbita spp.	1	1	Pospiviroid exocortiscitri	100.0
+host	Litchi chinensis	1	1	lychee viroid	100.0
+host	Trichoderma spirale	1	1	Trichoderma spirale orphan RNA	100.0
+host	Rehnmannia glutinosa	1	1	Pospiviroid latenscolumneae	100.0
+host	Industrial hemp	1	1	Cocadviroid latenshumuli	100.0
+host	Luffa aegyptiaca	1	1	Hostuviroid impedihumuli	100.0
+host	Basella alba	1	1	Iresine viroid 1	100.0
+host	Sorghum halepense	1	1	Pelamoviroid latenspruni	100.0
+host	Catharanthus roseus	1	1	Pospiviroid fusituberis	100.0
+host	Vicia faba	1	1	Pospiviroid exocortiscitri	100.0
+host	Solanum phureja	1	1	Pospiviroid fusituberis	100.0
+host	Parthenocissus heterophylla	1	1	Hostuviroid impedihumuli	100.0
+host	Oxalis latifolia	1	1	Pospiviroid impedichrysanthemi	100.0
+host	Vinca sp	1	1	Pospiviroid chloronani	100.0
+host	Nicandra physalodes	1	1	Pospiviroid fusituberis	100.0
+host	Physalis angulata	1	1	Pospiviroid fusituberis	100.0
+host	Celosia cristata	1	1	Iresine viroid 1	100.0
+host	Persimmon viroid	1	1	Persimmon viroid	100.0
+host	Celosia sp	1	1	Iresine viroid 1	100.0
+host	Petunia hybrid	1	1	Pospiviroid chloronani	100.0
+host	Denrocalamus bannaenensis	1	1	Apscaviroid cicatricimali	100.0
+host	Chenopodium quinoa	1	1	Apscaviroid cicatricimali	100.0
+host	Chenopodium amranticolor	1	1	Apscaviroid cicatricimali	100.0
+host	Pisum sativum	1	1	Apscaviroid cicatricimali	100.0
+host	Phaseolus vulgaris	1	1	Apscaviroid cicatricimali	100.0
+host	Petunia spp	1	1	Pospiviroid chloronani	100.0
+host	Apis mellifera	1	1	Pospiviroid impedichrysanthemi	100.0
+host	Early mandarin	1	1	Apscaviroid epsiloncitri	100.0
+host	Kinnow mandarin	1	1	Apscaviroid epsiloncitri	100.0
+host	Lycopersicon lycopersicum	1	1	Pospiviroid chloronani	100.0
+host	Chamomilla recutita	1	1	Pospiviroid fusituberis	100.0
+host	Method of	1	1	Pospiviroid fusituberis	100.0
+host	Brugmansia sanguinea	1	1	Pospiviroid chloronani	100.0
+host	Brugmansia candida	1	1	Pospiviroid fusituberis	100.0
+host	Mineola tangelo	1	1	Hostuviroid impedihumuli	100.0
+host	Page mandarin	1	1	Hostuviroid impedihumuli	100.0
+host	Champion on	1	1	Pear blister canker viroid	100.0
+host	Sui on	1	1	Pear blister canker viroid	100.0
+host	Vinca minor	1	1	Pospiviroid chloronani	100.0
+host	Cydonia oblonga	1	1	Pear blister canker viroid	100.0
+host	Cestrum sp	1	1	Pospiviroid apicimpeditum	100.0
+host	Brugmansia suaveolens	1	1	Pospiviroid fusituberis	100.0
+host	Solanum stramonifolium	1	1	Pospiviroid latenscolumneae	100.0
+host	Alternanthera sessilis	1	1	Iresine viroid 1	100.0
+host	Glandularia puchella	1	1	Pospiviroid exocortiscitri	100.0
+host	Arabidopsis thaliana	1	1	Pospiviroid fusituberis	100.0
+host	Solanum lycopersicae	1	1	Pospiviroid fusituberis	100.0
+host	Solanum tubersosum	1	1	Pospiviroid fusituberis	100.0
+host	Surfinia purple	1	1	Pospiviroid impedichrysanthemi	100.0
+host	Brunfelsia undulata	1	1	Columnea latent viroid-B	100.0
+host	Solanum pseudocapsicum	1	1	Tomato apical stunt viroid-S	100.0
+region	Asia	2559	51	Hostuviroid impedihumuli	16.3
+region	Europe	1603	35	Hostuviroid impedihumuli	19.09
+region	Africa	647	21	Pelamoviroid latenspruni	18.7
+region	North America	579	35	Cocadviroid latenshumuli	24.18
+region	Middle East	307	21	Hostuviroid impedihumuli	29.97
+region	South America	194	15	Hostuviroid impedihumuli	24.74
+region	Oceania	178	17	Apscaviroid etacitri	38.2

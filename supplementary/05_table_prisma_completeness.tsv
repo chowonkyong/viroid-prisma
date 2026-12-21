@@ -1,0 +1,21 @@
+subset	records	field	completeness_pct
+Master	17154	taxon	100.0
+Master	17154	length	100.0
+Master	17154	host	99.87
+Master	17154	country	35.37
+Master	17154	year	24.57
+3A. Natural Host	14828	taxon	100.0
+3A. Natural Host	14828	length	100.0
+3A. Natural Host	14828	host	99.85
+3A. Natural Host	14828	country	40.91
+3A. Natural Host	14828	year	28.42
+3B. Nicotiana benthamiana	2326	taxon	100.0
+3B. Nicotiana benthamiana	2326	length	100.0
+3B. Nicotiana benthamiana	2326	host	100.0
+3B. Nicotiana benthamiana	2326	country	0.04
+3B. Nicotiana benthamiana	2326	year	0.04
+Country + year known	3826	taxon	100.0
+Country + year known	3826	length	100.0
+Country + year known	3826	host	100.0
+Country + year known	3826	country	100.0
+Country + year known	3826	year	100.0

@@ -1,0 +1,33 @@
+{
+  "step": "02_filter_prisma",
+  "started_at_utc": "2026-12-14T10:16:48.480378+00:00",
+  "finished_at_utc": "2026-12-14T10:16:49.529954+00:00",
+  "length_filter_nt": {
+    "min": 100,
+    "max": 2000
+  },
+  "prisma_counts": {
+    "n_identified_raw": 17285,
+    "removed_duplicate_accession": 0,
+    "removed_missing_accession_or_org": 0,
+    "removed_non_viroid": 103,
+    "removed_length_out_of_range": 28,
+    "total_excluded": 131,
+    "n_included_master_cohort": 17154
+  },
+  "cohort_breakdown": {
+    "master_cohort": 17154,
+    "natural_host_subset_excl_nb": 14828,
+    "nb_model_host_subset": 2326
+  },
+  "taxonomy_breakdown": {
+    "assigned_records": 17154,
+    "unclassified_records": 0,
+    "unique_assigned_taxon_labels_count": 89
+  },
+  "outputs": {
+    "filtered_tsv": "/mnt/c/viroid_prisma/02_prisma_filtered.tsv",
+    "excluded_tsv": "/mnt/c/viroid_prisma/02_exclusion_log.tsv",
+    "counts_json": "/mnt/c/viroid_prisma/02_prisma_counts.json"
+  }
+}

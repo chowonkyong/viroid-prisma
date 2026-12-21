@@ -1,0 +1,42 @@
+{
+  "cohorts": {
+    "starting": 17154,
+    "recombinant_excluded": 0,
+    "contaminants_excluded": 0,
+    "final": 17154
+  },
+  "prisma_flow": {
+    "identified": 17285,
+    "excluded": 131,
+    "included": 17154
+  },
+  "percentages": [
+    {
+      "label": "host_recovery_recovery",
+      "n": 17132,
+      "N": 17154,
+      "pct": 99.87
+    },
+    {
+      "label": "country_recovery_recovery",
+      "n": 6067,
+      "N": 17154,
+      "pct": 35.37
+    },
+    {
+      "label": "year_recovery_recovery",
+      "n": 4215,
+      "N": 17154,
+      "pct": 24.57
+    }
+  ],
+  "percentage_groups": [
+    {
+      "label": "cohort_split",
+      "values": [
+        86.44,
+        13.56
+      ]
+    }
+  ]
+}

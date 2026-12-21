@@ -1,0 +1,67 @@
+{
+  "step": "03_recover_metadata",
+  "started_at_utc": "2026-12-17T01:52:47.587873+00:00",
+  "finished_at_utc": "2026-12-17T01:52:52.906383+00:00",
+  "total_records": 17154,
+  "host_recovery": {
+    "raw_known": 10898,
+    "after_step1_regex_dict": 17132,
+    "after_step2_linked_records": 17132,
+    "net_gain_vs_raw": 6234,
+    "remaining_unknown": 22,
+    "source_breakdown": {
+      "raw_host": 10898,
+      "Unknown": 22,
+      "regex_text": 6234
+    }
+  },
+  "country_recovery": {
+    "raw_known": 5826,
+    "after_step1_regex_dict": 5910,
+    "after_step2_linked_records": 6067,
+    "net_gain_vs_raw": 241,
+    "remaining_unknown": 11087,
+    "source_breakdown": {
+      "raw_country": 5826,
+      "Unknown": 11087,
+      "series_link": 82,
+      "pubmed_link": 43,
+      "bioproject_link": 32,
+      "regex_text": 84
+    }
+  },
+  "year_recovery": {
+    "raw_known": 4108,
+    "after_step1_regex_dict": 4147,
+    "after_step2_linked_records": 4215,
+    "net_gain_vs_raw": 107,
+    "remaining_unknown": 12939,
+    "source_breakdown": {
+      "raw_collection_date": 4108,
+      "Unknown": 12939,
+      "series_link": 65,
+      "regex_text": 39,
+      "pubmed_link": 3
+    }
+  },
+  "submission_metadata_coverage": {
+    "submission_year_known": 17154,
+    "submission_year_unknown": 0,
+    "submission_year_source_breakdown": {
+      "raw_gb_date": 17154
+    },
+    "submitter_country_known": 16546,
+    "submitter_country_unknown": 608,
+    "submitter_country_source_breakdown": {
+      "journal_or_author_text": 16460,
+      "collection_fallback:raw_country": 82,
+      "Unknown": 608,
+      "collection_fallback:regex_text": 4
+    }
+  },
+  "outputs": {
+    "recovered_tsv": "/mnt/c/viroid_prisma/03_metadata_recovered.tsv",
+    "summary_json": "/mnt/c/viroid_prisma/03_recovery_summary.json",
+    "unknown_sample_tsv": "/mnt/c/viroid_prisma/03_remaining_unknown_sample.tsv"
+  }
+}
