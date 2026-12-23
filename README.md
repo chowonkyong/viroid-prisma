@@ -102,7 +102,7 @@ python3 scripts/audit_numbers.py \
 ## Files
 
 - `prisma_viroid.py` — the full pipeline: download, screening, metadata
-  recovery, analysis, figures 1 to 11, manuscript tables, and the numeric
+  recovery, analysis, figures 1 to 6, manuscript tables, and the numeric
   audit entry point.
 - `scripts/audit_numbers.py` — numeric audit. It checks cohort arithmetic,
   stated percentages, and percentage sums against `results_summary.json`.
@@ -111,7 +111,7 @@ python3 scripts/audit_numbers.py \
   exclusion log, manuscript tables as a combined Excel workbook, and the
   download, screening, and recovery logs. See `supplementary/README.md`
   for the file list and row counts.
-- `figures/` — manuscript figures 1 to 11 as PNG and PDF files. See
+- `figures/` — Consolidated main Figures 1 to 6 and the graphical abstract are in figures/. Figure 1A is the PRISMA 2020 flow diagram (17,285 retrieved, 131 excluded, 17,154 included). See
   `figures/README.md` for the file list.
 
 ## Citation
